@@ -11,7 +11,7 @@ function TrialExpiry() {
   const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(false);
 
-  const API_URL = "http://127.0.0.1:5000/api/trials";
+  const API_URL = "https://subsleuth-ai-api.onrender.com/api/trials";
 
   // Load saved trials when dashboard opens
   useEffect(() => {
